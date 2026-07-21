@@ -41,64 +41,12 @@ function playRound(humanChoice, computerChoice) {
   
 }
 
-function playGame() {
-  // Round 1
-  let humanChoice = getHumanChoice()
-  console.log(`Human's Choice: ${humanChoice}`);
-
-  let computerChoice = getComputerChoice();
-  console.log(`Computer's Choice: ${computerChoice}`);
-
-  playRound(humanChoice,computerChoice);
-
-  // Round 2
-  humanChoice = getHumanChoice()
-  console.log(`Human's Choice: ${humanChoice}`);
-
-  computerChoice = getComputerChoice();
-  console.log(`Computer's Choice: ${computerChoice}`);
-
-  playRound(humanChoice,computerChoice);
-
-  // Round 3
-  humanChoice = getHumanChoice()
-  console.log(`Human's Choice: ${humanChoice}`);
-
-  computerChoice = getComputerChoice();
-  console.log(`Computer's Choice: ${computerChoice}`);
-
-  playRound(humanChoice,computerChoice);
-
-  // Round 4
-  humanChoice = getHumanChoice()
-  console.log(`Human's Choice: ${humanChoice}`);
-
-  computerChoice = getComputerChoice();
-  console.log(`Computer's Choice: ${computerChoice}`);
-
-  playRound(humanChoice,computerChoice);
-
-  // Round 5
-  humanChoice = getHumanChoice()
-  console.log(`Human's Choice: ${humanChoice}`);
-
-  computerChoice = getComputerChoice();
-  console.log(`Computer's Choice: ${computerChoice}`);
-
-  playRound(humanChoice,computerChoice);
-
-
-  console.log(`Final: Human-${humanScore} | Computer-${computerScore}`);
-  let winner = (humanScore > computerScore) ? "Human" : "Computer";
-  console.log(`We have a winner: ${winner}`)
-}
-
 
 let humanScore = 0
 let computerScore = 0
 let round = 0
 
 
-playGame()
+
 
 
