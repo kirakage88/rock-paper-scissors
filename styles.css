@@ -1,0 +1,181 @@
+body {
+  background-color: #1e1e1e;
+  display: flex;
+  gap: 40px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  flex-direction: column;
+  margin: 0;
+  min-width: 857.5px;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Lora", "Times New Roman";
+  color: #ffffff;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+  margin: 0;
+}
+
+h1 {
+  font-size: 2.986rem;
+}
+
+h2 {
+  font-size: 2.488rem;
+}
+
+h3 {
+  font-size: 2.074rem;
+}
+
+h4 {
+  font-size: 1.728rem;
+}
+
+h5 {
+  font-size: 1.44rem;
+}
+
+h6 {
+  font-size: 1.2rem;
+}
+
+.header {
+  /* border-color: #ffffff; */
+  /* border-style: dashed; */
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  padding: 32px;
+}
+
+#titleHeader {
+  margin: 0;
+}
+
+#creditsHeader {
+  margin: 0;
+}
+
+.buttonHeader {
+  /* border-color: #ffffff; */
+  /* border-style: dashed; */
+  display: flex;
+  width: auto;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 24px;
+  padding: 10px;
+}
+
+.buttonHeader h5 {
+  margin: 0;
+  font-style: italic;
+}
+
+button {
+  width: fit-content;
+  height: fit-content;
+  padding: 8px 16px;
+  background-color: #dfdfdf;
+  border-radius: 23px;
+  border-style: solid;
+  font-size: 2.488rem;
+}
+
+button:hover {
+  background-color: #9d9d9d;
+  border-style: none;
+  cursor: pointer;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 29px;
+}
+
+.gameBoard {
+  border-style: solid;
+  border-color: #2b2b2b;
+  border-width: 1px;
+  border-radius: 42px;
+  width: 743px;
+  height: 312px;
+  background: linear-gradient(180deg, #242424 0%, #1e1e1e 100%);
+  display: flex;
+  gap: 141px;
+  padding: 38px 0px;
+  justify-content: center;
+  align-items: center;
+}
+
+.humanChoice {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: fit-content;
+  gap: 46px;
+}
+
+.computerChoice {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: fit-content;
+  gap: 46px;
+}
+
+.choiceCircle {
+  width: 148px;
+  aspect-ratio: 1/1;
+  background-color: #1f1f1f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-color: #d9d9d9;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 140px;
+}
+
+.scoreBoard {
+  border-style: solid;
+  border-color: #2b2b2b;
+  border-width: 1px;
+  border-radius: 42px;
+  width: 427px;
+  background: linear-gradient(180deg, #242424 0%, #1e1e1e 100%);
+  display: flex;
+  gap: 141px;
+  padding: 38px 158px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.scoreDivider {
+  width: 9px;
+  height: 94px;
+  background-color: #d9d9d9;
+  border-radius: 32px;
+}
+
+#humanChoiceText,
+#computerChoiceText {
+  white-space: pre-wrap;
+}
