@@ -1,13 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rock Paper Scissors</title>
-  <script src="javascript.js"></script>
-</head>
-<body>
-  <p>Rock Paper Scissors Game</p>
-  <p>Open Console to start the Game</p>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <script src="javascript.js" defer></script>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <h1 id="titleHeader">Rock Paper Scissors</h1>
+      <h5 id="creditsHeader">Created by: Kira</h5>
+    </div>
+
+    <div class="buttonHeader">
+      <h5>Choose one to play!</h5>
+      <div class="buttonContainer">
+        <button id="rockButton">🪨</button>
+        <button id="paperButton">📰</button>
+        <button id="scissorsButton">✂️</button>
+      </div>
+    </div>
+
+    <div class="gameBoard">
+      <div class="humanChoice">
+        <h1 class="choiceCircle">-</h1>
+        <h4>Human</h4>
+      </div>
+      <h3>VS</h3>
+      <div class="computerChoice">
+        <h1 class="choiceCircle">-</h1>
+        <h4>Computer</h4>
+      </div>
+    </div>
+
+    <div class="scoreBoard">
+      <h1 id="humanScore">0</h1>
+      <div class="scoreDivider"></div>
+      <h2 id="computerScore">0</h2>
+  </body>
 </html>
